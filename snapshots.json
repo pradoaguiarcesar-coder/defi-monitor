@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-24T17:39:24.611133+00:00",
+  "last_run": "2026-12-24T22:45:04.162517+00:00",
   "protocols": {
     "OnRe": {
       "tvl": null,
@@ -12,23 +12,23 @@
       "status": "🟢"
     },
     "Unitas": {
-      "tvl": 74220832,
+      "tvl": 74298665,
       "price": null,
       "status": "🟢"
     },
     "Hylo": {
-      "tvl": 21543770,
+      "tvl": 21249391,
       "price": null,
       "status": "🔴"
     },
     "Paxos Global Dollar": {
       "tvl": null,
-      "price": 1.0,
+      "price": 0.999987,
       "status": "🟢"
     },
     "Ethena": {
-      "tvl": 5392831606.91234,
-      "price": 0.999865,
+      "tvl": 5392333328.01382,
+      "price": 0.999793,
       "status": "🟢"
     },
     "Apyx": {
@@ -37,27 +37,27 @@
       "status": "🟢"
     },
     "Lido (wstETH)": {
-      "tvl": 15236207312,
-      "price": null,
+      "tvl": 14935407817,
+      "price": 1947.03,
       "status": "🟢"
     },
     "Exponent": {
-      "tvl": 48608388,
+      "tvl": 48544092,
       "price": null,
       "status": "🟡"
     },
     "Morpho": {
-      "tvl": 13122564318.680439,
+      "tvl": 13024512809.36829,
       "price": null,
       "status": "🟢"
     },
     "Project X": {
-      "tvl": 32988677.3574,
+      "tvl": 32916068.46854,
       "price": null,
       "status": "🟢"
     },
     "Kamino": {
-      "tvl": 1463904256.45788,
+      "tvl": 1453533153.71228,
       "price": null,
       "status": "🟢"
     }
@@ -66,47 +66,47 @@
     "Morpho — mercados com WBTC": {
       "pools": {
         "2d1aa052-64c0-4c2c-82a0-db39062f04ab": {
-          "tvlUsd": 144155135,
+          "tvlUsd": 143298535,
           "apy": 0
         },
         "c037a916-a462-4c65-b217-100db0fdc0e0": {
-          "tvlUsd": 77065069,
+          "tvlUsd": 75993879,
           "apy": 0
         },
         "4a1b9d9b-a752-406a-8fb4-4ed8a8fe0981": {
-          "tvlUsd": 69886153,
+          "tvlUsd": 69113881,
           "apy": 0
         },
         "3dacc646-46d0-4c49-b135-2f25b955316c": {
-          "tvlUsd": 10393335,
+          "tvlUsd": 10240827,
           "apy": 0
         },
-        "fbc21237-26d7-49d1-8993-7e7e1625ddda": {
-          "tvlUsd": 5259548,
-          "apy": 0
+        "a14e12ee-9996-5d68-8960-ba5cb79b4611": {
+          "tvlUsd": 5359047,
+          "apy": 5.53353
         }
       }
     },
     "Morpho — mercados com wstETH": {
       "pools": {
         "4ce0c458-2171-463b-92ce-458afe367a4e": {
-          "tvlUsd": 237699570,
+          "tvlUsd": 232342240,
           "apy": 0
         },
         "58e1b97d-4391-4444-9160-7eef2e159013": {
-          "tvlUsd": 97683483,
+          "tvlUsd": 95483164,
           "apy": 0
         },
         "462c6f50-ceab-4235-aa0e-21ee1e345908": {
-          "tvlUsd": 58302434,
+          "tvlUsd": 56989173,
           "apy": 0
         },
         "7d114ce1-2af1-42c3-a719-406fbbc3ed92": {
-          "tvlUsd": 53365776,
+          "tvlUsd": 52163712,
           "apy": 0
         },
         "4e678acf-4fd2-4f2b-b2fb-13130f8c6f27": {
-          "tvlUsd": 23454401,
+          "tvlUsd": 22926091,
           "apy": 0
         }
       }
@@ -114,35 +114,35 @@
     "Kamino — saúde dos empréstimos": {
       "pools": {
         "f3d99b7b-1691-48b6-b3b0-87838e231a51": {
-          "tvlUsd": 145262773,
+          "tvlUsd": 145196462,
           "apy": 0
         },
         "36f636df-3783-5b1b-b1c9-493e72cc51f4": {
-          "tvlUsd": 104444333,
-          "apy": 7.68194
-        },
-        "1accaa9f-f4fa-4063-9502-1733ed8e4832": {
-          "tvlUsd": 78881857,
-          "apy": 0
+          "tvlUsd": 104558734,
+          "apy": 7.67137
         },
         "1eba52a9-e5d4-43d0-9758-31628204eba3": {
-          "tvlUsd": 75843550,
+          "tvlUsd": 75647460,
+          "apy": 0
+        },
+        "1accaa9f-f4fa-4063-9502-1733ed8e4832": {
+          "tvlUsd": 68186829,
           "apy": 0
         },
         "65be9bac-dea7-5d51-a834-e3ae988c6f0e": {
-          "tvlUsd": 63156676,
-          "apy": 3.66326
+          "tvlUsd": 63160480,
+          "apy": 3.64795
         },
         "1da10c92-fd2e-4506-a4d1-8c8fa22ff744": {
-          "tvlUsd": 59190089,
+          "tvlUsd": 58139777,
           "apy": 0.00035
         },
         "78b91d8b-0834-5d71-93aa-465b9571fa3f": {
-          "tvlUsd": 48450600,
+          "tvlUsd": 47419751,
           "apy": 0
         },
         "c71103c1-773a-4cee-a813-3177fa7770de": {
-          "tvlUsd": 37655566,
+          "tvlUsd": 37658143,
           "apy": 0
         }
       }
